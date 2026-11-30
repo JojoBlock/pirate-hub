@@ -103,12 +103,6 @@ h1 {
 .trust-row { margin: 20px 0 0; font-size: 14px; font-weight: 600; color: var(--muted); }
 .subtitle { font-size: 18px; font-weight: 600; color: var(--muted); margin: 0 0 16px; }
 .intro { margin: 0 auto 24px; max-width: 560px; }
-.cover-img {
-  width: min(100%, 420px);
-  margin: 0 auto 24px;
-  border-radius: 12px;
-  box-shadow: 0 8px 30px rgba(38, 70, 83, 0.25);
-}
 .hero-note { margin: 20px 0 0; font-size: 14px; color: var(--muted); }
 .badge-18 {
   display: inline-block;
@@ -163,7 +157,54 @@ h1 {
 }
 .product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(38, 70, 83, 0.14); }
 .product-link { display: block; color: inherit; text-decoration: none; }
-.product-cover { width: 100%; height: 300px; object-fit: cover; object-position: top; }
+/* Book — a real book, not a flat picture: cover + spine + page edges */
+.product-cover-wrap {
+  background: linear-gradient(180deg, #f3ead0, #ecdfbe);
+  padding: 28px 20px 24px;
+  display: flex;
+  justify-content: center;
+}
+.book { position: relative; transform: rotate(-2deg); }
+.book img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px 8px 8px 3px;
+  box-shadow: 10px 14px 28px rgba(38, 70, 83, 0.3);
+}
+.book-sm { width: 200px; }
+.book-lg { width: min(100%, 300px); margin: 0 auto 24px; }
+.book-spine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 14px;
+  background: linear-gradient(90deg, var(--sea-dark), var(--sea) 60%, var(--teal));
+  border-radius: 3px 0 0 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.book-spine span {
+  writing-mode: vertical-rl;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: var(--saffron);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.book-pages {
+  position: absolute;
+  top: 4px;
+  right: -6px;
+  bottom: 4px;
+  width: 6px;
+  background: repeating-linear-gradient(180deg, #fffdf4 0 2px, #d8cfb2 2px 4px);
+  border-radius: 0 2px 2px 0;
+}
 .product-body { padding: 20px 20px 24px; }
 .product-tags { display: flex; gap: 8px; margin: 0 0 10px; }
 .tag {
