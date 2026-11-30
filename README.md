@@ -1,23 +1,24 @@
 # Pirate Hub
 
-Pirate Hub is home to dark pirate books and manga. First aboard: *The
-Crimson Tide* — Captain Seraphina Vale stole a map with her mother's name
-on it, and the river on it is shaped like a key. Read Chapters 1–4 free.
-For readers 18+. More pirate books are coming to the Hub.
+A private home for dark pirate manga. One page, one manga: *The Crimson
+Tide* — Captain Seraphina Vale stole a map with her mother's name on it,
+and the river on it is shaped like a key. Read Chapters 1–4 free. For
+readers 18+. Not linked or promoted anywhere — direct link only.
 
 Live site: https://jojoblock.github.io/pirate-hub/
 
 ## What's here
 
-- `index.html` — landing page: story, chapters, manga reader, cast,
-  Book Two teaser, more-books note, free PDF download.
-- `styles.css` — dark pirate theme (near-black, crimson, old gold).
+- `index.html` — one page: cover, one-line intro, and a single section
+  "The Crimson Tide" holding all manga pages plus the PDF download.
+- `styles.css` — clean, mobile-first, light theme (white, near-black
+  text, one crimson accent), Inter font. Base styles are for phones.
 - `script.js` — full-size page viewer, footer year, back-to-top.
 - `assets/pages/page-01.png` … `page-18.png` — the manga pages.
   Page 1 is the cover, pages 2–17 are Chapters 1–4, page 18 is the cast.
 - `assets/crimson-tide-chapters-1-4.pdf` — the complete manga as one PDF.
 
-## Chapters — The Crimson Tide
+## The manga — The Crimson Tide
 
 | Chapter | Title | Pages |
 | ------- | ----- | ----- |
