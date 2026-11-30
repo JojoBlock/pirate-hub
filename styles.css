@@ -1,0 +1,334 @@
+/* The Crimson Tide — dark pirate manga landing page.
+   Palette: near-black sea, crimson tide, old gold, parchment. */
+
+:root {
+  --bg: #0a0a10;
+  --bg-alt: #101018;
+  --card: #14141d;
+  --line: #2a2a38;
+  --text: #ece5d8;
+  --muted: #b8b0a0;
+  --crimson: #b3122e;
+  --crimson-bright: #d71f3f;
+  --gold: #c9a227;
+  --gold-soft: #e3c766;
+  --radius: 14px;
+  --max: 1100px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Spectral", Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--gold-soft); }
+a:hover { color: var(--gold); }
+
+h1, h2, h3, .brand, .kicker, .chapter-no, .btn {
+  font-family: "Cinzel", "Times New Roman", serif;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 7vw, 4.5rem);
+  line-height: 1.02;
+  margin: 0.1em 0 0.15em;
+  letter-spacing: 0.02em;
+  color: #fff;
+}
+
+h2 {
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  line-height: 1.15;
+  margin: 0 0 0.6em;
+  color: #fff;
+}
+
+h3 { font-size: 1.25rem; line-height: 1.3; margin: 0 0 0.4em; }
+
+p { margin: 0 0 1em; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 760px; }
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(10, 10, 16, 0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 60px;
+}
+.brand {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.site-nav { display: flex; gap: 20px; margin-left: auto; flex-wrap: wrap; }
+.site-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-family: "Spectral", Georgia, serif;
+}
+.site-nav a:hover { color: #fff; }
+.age-badge {
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-family: "Cinzel", serif;
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* Hero */
+.hero {
+  padding: 56px 0 64px;
+  background:
+    radial-gradient(900px 480px at 85% -10%, rgba(179, 18, 46, 0.35), transparent 60%),
+    radial-gradient(700px 420px at -10% 110%, rgba(201, 162, 39, 0.12), transparent 60%),
+    var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: start;
+}
+.kicker {
+  color: var(--gold);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin: 0 0 0.6em;
+}
+.subtitle { font-size: 1.25rem; color: var(--muted); margin-bottom: 0.4em; }
+.tagline {
+  font-size: 1.35rem;
+  font-style: italic;
+  color: #fff;
+  margin-bottom: 0.9em;
+}
+.hero-text { color: var(--text); }
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin: 1.4em 0 1em; }
+.hero-note { color: var(--muted); font-size: 0.95rem; }
+.badge-18 {
+  display: inline-block;
+  border: 1px solid var(--text);
+  padding: 2px 8px;
+  font-family: "Cinzel", serif;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #fff;
+  margin-right: 6px;
+}
+.cover-img {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 12px 22px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.btn-primary { background: var(--crimson); color: #fff; }
+.btn-primary:hover { background: var(--crimson-bright); color: #fff; }
+.btn-ghost { border-color: var(--gold); color: var(--gold-soft); background: transparent; }
+.btn-ghost:hover { background: rgba(201, 162, 39, 0.12); color: var(--gold-soft); }
+.btn-small { padding: 9px 16px; font-size: 0.9rem; background: var(--crimson); color: #fff; }
+.btn-small:hover { background: var(--crimson-bright); color: #fff; }
+
+/* Sections */
+.section { padding: 64px 0; }
+.section-alt { background: var(--bg-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.section-intro { color: var(--muted); font-size: 1.1rem; }
+
+/* Chapter cards */
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 28px;
+}
+.chapter-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 26px 26px 22px;
+  display: flex;
+  flex-direction: column;
+}
+.chapter-no {
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  margin: 0 0 0.5em;
+}
+.chapter-pages { color: var(--muted); font-size: 0.95rem; margin-bottom: 0.7em; }
+.cliffhanger { color: var(--gold-soft); font-style: italic; }
+.chapter-card .btn { margin-top: auto; align-self: flex-start; }
+
+/* Reader */
+.reader-chapter { margin: 48px 0 8px; }
+.reader-chapter h3 { font-size: 1.5rem; margin-bottom: 18px; }
+.reader-chapter h3 span { color: var(--gold); }
+.manga-page {
+  max-width: 760px;
+  margin: 0 auto 18px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5);
+  cursor: zoom-in;
+  background: #fff;
+}
+.reader-nav { text-align: center; margin: 8px 0 0; }
+.reader-nav a { margin: 0 12px; text-decoration: none; font-weight: 600; }
+
+/* Cast */
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 28px 0;
+}
+.cast-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+}
+.cast-role { color: var(--gold); font-style: italic; margin-bottom: 0.5em; }
+.cast-img { max-width: 760px; margin: 0 auto; }
+
+/* Book Two */
+.book-two {
+  background:
+    radial-gradient(800px 380px at 50% 0%, rgba(179, 18, 46, 0.28), transparent 65%),
+    var(--bg);
+  text-align: center;
+}
+.book-two-line {
+  font-size: 1.4rem;
+  font-style: italic;
+  color: #fff;
+}
+.coming-soon {
+  font-family: "Cinzel", serif;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 1.6em;
+}
+
+/* Download */
+.download-box { text-align: center; }
+.fine-print { color: var(--muted); font-size: 0.95rem; }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 36px 0 48px;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+.site-footer strong { color: var(--text); }
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(5, 5, 8, 0.94);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.lightbox[hidden] { display: none; }
+.lightbox img {
+  max-height: 88vh;
+  max-width: 96vw;
+  width: auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+}
+.lightbox-caption { color: var(--muted); margin: 12px 0 0; text-align: center; }
+.lightbox-close {
+  position: absolute;
+  top: 14px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Back to top */
+.to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 60;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--gold);
+  background: rgba(10, 10, 16, 0.9);
+  color: var(--gold);
+  font-size: 1.3rem;
+  cursor: pointer;
+  display: none;
+}
+.to-top.show { display: block; }
+
+/* Responsive */
+@media (max-width: 860px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .hero-art { max-width: 520px; }
+  .chapter-grid, .cast-grid { grid-template-columns: 1fr; }
+  .site-nav { gap: 14px; }
+}
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+  .section { padding: 48px 0; }
+  .hero { padding: 40px 0 48px; }
+  .site-nav a { font-size: 0.9rem; }
+  .brand { font-size: 1rem; }
+}
