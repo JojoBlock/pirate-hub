@@ -1,24 +1,31 @@
 # Pirate Hub
 
-A private home for dark pirate manga. One page, one manga: *The Crimson
-Tide* — Captain Seraphina Vale stole a map with her mother's name on it,
-and the river on it is shaped like a key. Read Chapters 1–4 free. For
-readers 18+. Not linked or promoted anywhere — direct link only.
+A private home for dark pirate books and manga. The homepage lists books
+as products; each product opens its own landing page. One book aboard so
+far: *The Crimson Tide*. Not linked or promoted anywhere — direct link
+only.
 
 Live site: https://jojoblock.github.io/pirate-hub/
 
-## What's here
+Palette — from coolors.co:
+https://coolors.co/palette/264653-2a9d8f-e9c46a-f4a261-e76f51
+Deep sea teal #264653, teal #2A9D8F, saffron #E9C46A, sandy orange
+#F4A261, burnt sienna #E76F51.
 
-- `index.html` — one page: cover, one-line intro, and a single section
-  "The Crimson Tide" holding all manga pages plus the PDF download.
-- `styles.css` — clean, mobile-first, light theme (white, near-black
-  text, one crimson accent), Inter font. Base styles are for phones.
+## Pages
+
+- `index.html` — homepage: hero, Books grid with one product card
+  (The Crimson Tide → `the-crimson-tide.html`). No manga content and
+  no download here.
+- `the-crimson-tide.html` — the book's landing page: cover, intro,
+  Chapters 1–4 reader, cast, Book Two note, PDF download.
+- `styles.css` — shared stylesheet, mobile-first, palette above.
 - `script.js` — full-size page viewer, footer year, back-to-top.
 - `assets/pages/page-01.png` … `page-18.png` — the manga pages.
   Page 1 is the cover, pages 2–17 are Chapters 1–4, page 18 is the cast.
 - `assets/crimson-tide-chapters-1-4.pdf` — the complete manga as one PDF.
 
-## The manga — The Crimson Tide
+## The book — The Crimson Tide
 
 | Chapter | Title | Pages |
 | ------- | ----- | ----- |
