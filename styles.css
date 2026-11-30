@@ -332,3 +332,6 @@ p { margin: 0 0 1em; }
   .site-nav a { font-size: 0.9rem; }
   .brand { font-size: 1rem; }
 }
+
+/* Pirate Hub note under the hero tagline */
+.hub-note { color: var(--gold-soft); font-style: italic; margin-top: -0.4rem; }
